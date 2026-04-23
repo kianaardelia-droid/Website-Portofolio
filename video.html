@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Video 🎬</title>
+    <!-- Font Bulat Lucu -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --pooh-yellow: #FFB703;
+            --pooh-orange: #FB8500;
+            --pooh-red: #E63946;
+            --text-brown: #5C4033;
+            --honey-bg: #FFF9E6;
+        }
+
+        /* --- ANIMASI HALUS --- */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            color: var(--text-brown);
+            /* BACKGROUND HUTAN POOH */
+            background-image: url('https://i.pinimg.com/1200x/26/a0/91/26a091dea1924d5e112ec10e714f64fe.jpg');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: rgba(255, 183, 3, 0.92);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 8px solid var(--pooh-orange);
+            border-radius: 0 0 50px 50px;
+            backdrop-filter: blur(5px);
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        header h1 {
+            font-family: 'Fredoka', sans-serif;
+            margin: 0;
+            font-size: 2.2em;
+            text-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            background-color: var(--pooh-red);
+            padding: 12px 25px;
+            text-align: center;
+            width: fit-content;
+            margin: -25px auto 30px;
+            border-radius: 40px;
+            box-shadow: 0 8px 25px rgba(230, 57, 70, 0.4);
+            border: 3px solid white;
+            position: sticky;
+            top: 15px;
+            z-index: 99;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s all ease;
+            display: inline-block;
+        }
+
+        nav a:hover { 
+            color: var(--pooh-yellow); 
+            transform: scale(1.15);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 40px;
+            border-radius: 40px;
+            border: 3px dashed var(--pooh-yellow);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .content-text h2 {
+            font-family: 'Fredoka', sans-serif;
+            color: var(--pooh-orange);
+            font-size: 1.8em;
+            margin-top: 25px;
+        }
+
+        .content-text p {
+            line-height: 1.8;
+            background: rgba(255, 255, 255, 0.6);
+            padding: 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .video-box {
+            margin-top: 40px;
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border: 5px solid var(--pooh-yellow);
+            transition: 0.4s ease;
+        }
+
+        .video-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(251, 133, 0, 0.2);
+        }
+
+        .video-box iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border-radius: 20px;
+            border: 8px solid var(--honey-bg);
+        }
+
+        footer {
+            background-color: var(--pooh-yellow);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            border-top: 8px solid var(--pooh-orange);
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .container { width: 92%; padding: 20px; }
+            .video-box iframe { height: 250px; }
+            header h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍯 PORTOFOLIO KIANA ARDELIA 🍯</h1>
+    <p>✨ Karya Nyata dari Proses Belajar ✨</p>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Beranda</a>
+    <a href="profil1.html">🧸 Profil</a>
+    <a href="video.html">🎬 Video</a>
+    <a href="project.html">📂 Project</a>
+</nav>
+
+<div class="container">
+    <div class="content-text">
+        <h2>🍯 Video Argumentasi</h2>
+        <p><i>Video ini berisi pengalaman mengikuti kegiatan Internship Curriculum di Queen Nara. Dalam video dijelaskan proses belajar secara langsung di tempat usaha seperti membuat gelang, bagcharm, cincin, dan strap phone. Selain membuat produk, disana kita juga mempelajari pengemasan produk dan cara menentukan HPP. Video ini juga menunjukkan bagaimana kegiatan IC membantu siswa memahami dunia kerja dan usaha secara nyata.</i></p>
+
+        <h2>📌 Topik yang Diangkat</h2>
+        <p><i>Topik yang saya angkat yaitu pentingnya program Internship curriculum di Queen Nara dalam meningkatkan kreativitas dan jiwa wirausaha siswa.</i></p>
+
+        <h2>🎯 Alasan Memilih Topik</h2>
+        <p><i>Alasan saya memilih topik tersebut karena program IC memberikan pengalaman kerja atau praktik langsung di tempat usaha yang dapat membantu siswa mengenal dunia usaha dan melatih keterampilan siswa.</i></p>
+
+        <h2>🌟 Pesan dan Harapan</h2>
+        <p><i>Saya berharap setelah menonton video ini, penonton dapat memahami bahwa belajar tidak hanya dilakukan di dalam kelas, tetapi juga melalui pengalaman langsung. Penonton juga diharapkan lebih menghargai proses dalam membuat suatu produk, termotivasi untuk mencoba hal baru, serta menyadari pentingnya kreativitas, ketelitian, dan jiwa wirausaha sejak dini. Semoga penonton dapat terinspirasi untuk mencoba pengalaman belajar di luar kelas dan siap untuk menghadapi dunia usaha. </i></p>
+    </div>
+
+    <div class="video-box">
+        <h2>🎥 Video Karya Saya</h2>
+<iframe 
+    src="https://www.youtube-nocookie.com/embed/NESZXzr-rko"
+    width="100%"
+    height="450"
+    frameborder="0"
+    allowfullscreen>
+</iframe>
+    </div>
+</div>
+
+<footer>
+    <p>🍯 Ujian Praktik Terintegrasi | SMPIT Al Haraki | Kiana Ardelia@2026 🍯</p>
+</footer>
+
+</body>
+</html>
